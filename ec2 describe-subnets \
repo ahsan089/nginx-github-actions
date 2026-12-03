@@ -1,0 +1,58 @@
+{
+    "NetworkAcls": [
+        {
+            "Associations": [
+                {
+                    "NetworkAclAssociationId": "aclassoc-04364deb1b008fd36",
+                    "NetworkAclId": "acl-02c1ba8bc329ab1b2",
+                    "SubnetId": "subnet-01e732319c996c166"
+                },
+                {
+                    "NetworkAclAssociationId": "aclassoc-0a1b6d5cb842b11b6",
+                    "NetworkAclId": "acl-02c1ba8bc329ab1b2",
+                    "SubnetId": "subnet-0131a4044d21092d4"
+                },
+                {
+                    "NetworkAclAssociationId": "aclassoc-0d3f87eb82aa58472",
+                    "NetworkAclId": "acl-02c1ba8bc329ab1b2",
+                    "SubnetId": "subnet-0c4e1829beb5ad2a9"
+                }
+            ],
+            "Entries": [
+                {
+                    "CidrBlock": "0.0.0.0/0",
+                    "Egress": true,
+                    "Protocol": "-1",
+                    "RuleAction": "allow",
+                    "RuleNumber": 100
+                },
+                {
+                    "CidrBlock": "0.0.0.0/0",
+                    "Egress": true,
+                    "Protocol": "-1",
+                    "RuleAction": "deny",
+                    "RuleNumber": 32767
+                },
+                {
+                    "CidrBlock": "0.0.0.0/0",
+                    "Egress": false,
+                    "Protocol": "-1",
+                    "RuleAction": "allow",
+                    "RuleNumber": 100
+                },
+                {
+                    "CidrBlock": "0.0.0.0/0",
+                    "Egress": false,
+                    "Protocol": "-1",
+                    "RuleAction": "deny",
+                    "RuleNumber": 32767
+                }
+            ],
+            "IsDefault": true,
+            "NetworkAclId": "acl-02c1ba8bc329ab1b2",
+            "Tags": [],
+            "VpcId": "vpc-09729425177ef2e22",
+            "OwnerId": "929026881660"
+        }
+    ]
+}
